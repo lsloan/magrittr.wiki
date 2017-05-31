@@ -1,0 +1,1 @@
+This is a super-interesting idea.  I don't necessarily like the cryptic symbols that are added to the language, but the idea of unnesting function calls and spreading them into a pipeline could make code a lot more readable.  I wonder whether this concept can be applied to other languages, like Python and PHP.
